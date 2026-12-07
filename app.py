@@ -38,7 +38,7 @@ vector_store = InMemoryVectorStore.from_documents(
 user_question = input("Ask a banking question: ")
 
 # search for the most similar document
-results = vector_store.similarity_search_with_score(user_question, k=1)
+results = vector_store.similarity_search_with_score(user_question,k=1)
 
 # display the result
 best_document, similarity_score = results[0]
